@@ -263,7 +263,7 @@ export function migrateSprints(env: JiraEnv): { total: number; assigned: number 
   for (const p of plans.filter((x) => x.want === "active")) {
     const sid = sprintId.get(p.ext)!;
     if (row(sid)?.state !== "planned") continue;
-    try { sprintsSvc.startSprint(actor, sid); } catch (e) { tracker.warn(`sprint ${p.name}: could not start (${(e as Error).message}); left planned`); }
+    try { sprintsSvc.startSprint(actor, sid, { today: env.today }); } catch (e) { tracker.warn(`sprint ${p.name}: could not start (${(e as Error).message}); left planned`); }
   }
   // sprint history: the earlier (completed) sprints of every task, so carried-over work shows where it has been
   for (const [key, jiraSprints] of env.taskSprints) {
