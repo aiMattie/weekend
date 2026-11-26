@@ -123,14 +123,15 @@ export function deleteSprint(actor: Actor, sprintId: string): void {
   if (cur.itemId) itemsSvc.remove(actor, cur.itemId);
 }
 
-export function startSprint(actor: Actor, sprintId: string): SprintDto {
+/** `opts.today` lets a sync with its own clock (the Jira migration) judge whether the sprint dates are past. */
+export function startSprint(actor: Actor, sprintId: string, opts: { today?: string } = {}): SprintDto {
   const cur = getSprintRow(sprintId);
   requireBoard(actor, cur.boardId, "board:edit_items");
   if (cur.state !== "planned") throw new ConflictError("Alleen een geplande sprint kan worden gestart");
   if (db.select().from(sprints).where(and(eq(sprints.boardId, cur.boardId), eq(sprints.state, "active"))).get()) throw new ConflictError("Er is al een actieve sprint: sluit die eerst af");
   reconcile(cur.boardId);
   const now = nowIso();
-  const today = dayOf(now);
+  const today = opts.today ?? dayOf(now);
   const startsOn = !cur.startsOn || cur.startsOn > today ? today : cur.startsOn;
   const endsOn = !cur.endsOn || cur.endsOn < today ? sprintEndsOn(today, sprintWeeksOf(cur.boardId)) : cur.endsOn;
   const rows = histRows(sprintId);
