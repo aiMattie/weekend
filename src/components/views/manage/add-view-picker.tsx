@@ -14,7 +14,7 @@ interface Props {
 }
 
 /** "Add view" picker: a grid of view types with icon, name and description. */
-const ORDER = ["table", "gantt", "chart", "calendar", "kanban", "timeline", "workload", "cards", "map", "files", "form"];
+const ORDER = ["table", "gantt", "chart", "calendar", "kanban", "timeline", "workload", "matrix", "cards", "map", "files", "form"];
 const rank = (t: string) => (ORDER.includes(t) ? ORDER.indexOf(t) : 99);
 
 export function AddViewPicker({ anchorEl, onClose, onPick, devBoard }: Props) {

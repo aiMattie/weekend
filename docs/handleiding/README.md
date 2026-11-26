@@ -11,7 +11,7 @@ Begin bij [Aan de slag](00-aan-de-slag.md) als je nieuw bent. Wil je weten hoe j
 | [Aan de slag](00-aan-de-slag.md) | Inloggen, rondleiding van het scherm, snelstart met je eerste board, item, status en update, sneltoetsen |
 | [Workspaces en boards](01-workspaces-en-boards.md) | Workspaces, folders en boards beheren; zoeken, filteren, sorteren, slepen, bulkacties, undo en het toetsenbord in de tabel |
 | [Columns](02-columns.md) | Kolomtypes toevoegen en invullen, labels, kolommenu, boards koppelen, mirror en formules |
-| [Views](03-views.md) | Kanban, Calendar, Timeline, Gantt, Workload, Cards, Chart, Map, Files gallery en Form |
+| [Views](03-views.md) | Kanban, Calendar, Timeline, Gantt, Workload, Matrix, Cards, Chart, Map, Files gallery en Form |
 | [Itempaneel, updates, Inbox en My work](04-itempaneel-en-updates.md) | Samenwerken in een item: updates, @vermeldingen, bestanden, activiteitenlogboek, Inbox en My work |
 | [Automations, workflows en integraties](05-automations.md) | Recepten, eigen automations, logboek, workflows met goedkeuring, Integrations center en webhooks |
 | [Dashboards](06-dashboards.md) | Dashboards met widgets over meerdere boards, filters, delen en TV-modus |
