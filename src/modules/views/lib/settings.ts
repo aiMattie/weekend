@@ -3,6 +3,7 @@
  * board's columns, and the field list the generic settings dialog renders. Pure (no React).
  */
 import type { ColumnDto } from "@/lib/board-types";
+import { MATRIX_ROW_TYPES, MATRIX_VALUE_TYPES } from "./matrix";
 
 export type FieldKind = "column" | "columns" | "select" | "number" | "toggle";
 export interface FieldDef {
@@ -59,6 +60,15 @@ export const VIEW_FIELDS: Record<string, FieldDef[]> = {
     { key: "capacityPerDay", label: "vw.set.capacity", kind: "number", min: 1, max: 24 },
     { key: "defaultDailyHours", label: "vw.set.defaultDaily", kind: "number", min: 0, max: 24 },
     { key: "granularity", label: "vw.set.granularity", kind: "select", options: [{ value: "day", label: "vw.zoom.day" }, { value: "week", label: "vw.zoom.week" }] },
+  ],
+  matrix: [
+    { key: "dateColumnId", label: "vw.set.timelineColumn", kind: "column", types: DATE_TYPES },
+    { key: "valueColumnIds", label: "vw.set.matrixValues", kind: "columns", types: MATRIX_VALUE_TYPES },
+    { key: "groupColumnId", label: "vw.set.matrixGroup", kind: "column", types: MATRIX_ROW_TYPES, optional: true },
+    { key: "rowColumnId", label: "vw.set.matrixRows", kind: "column", types: MATRIX_ROW_TYPES, optional: true },
+    { key: "showItems", label: "vw.set.matrixShowItems", kind: "toggle" },
+    { key: "showWeekends", label: "vw.set.showWeekends", kind: "toggle" },
+    { key: "period", label: "vw.set.matrixPeriod", kind: "select", options: [{ value: "week", label: "vw.zoom.week" }, { value: "month", label: "vw.zoom.month" }, { value: "quarter", label: "vw.zoom.quarter" }] },
   ],
   cards: [
     { key: "coverColumnId", label: "vw.set.coverColumn", kind: "column", types: ["file"], optional: true },

@@ -16,6 +16,7 @@ import { chartView } from "./chart";
 import { mapView } from "./map";
 import { filesView } from "./files";
 import { formView } from "./form";
+import { matrixView } from "./matrix";
 import { devViews } from "./dev";
 import type { ViewTypeDefinition } from "./types";
 
@@ -31,6 +32,7 @@ const definitions: ViewTypeDefinition[] = [
   mapView,
   filesView,
   formView,
+  matrixView,
   ...devViews,
   // <- add new view types above this line
 ];

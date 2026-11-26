@@ -6,7 +6,7 @@ Een board kan meerdere **views** hebben: dezelfde items, anders getoond. De view
 
 1. Open een board.
 2. Klik op de **+** rechts van de laatste tab.
-3. Kies een view in het keuzescherm. Elke view heeft een icoon en een korte beschrijving: Table, Kanban, Calendar, Timeline, Gantt, Workload, Cards, Chart, Map, Files gallery, Form.
+3. Kies een view in het keuzescherm. Elke view heeft een icoon en een korte beschrijving: Table, Kanban, Calendar, Timeline, Gantt, Workload, Matrix, Cards, Chart, Map, Files gallery, Form.
 4. De nieuwe view opent direct. Heeft het board nog geen geschikte kolom (bijvoorbeeld een date-kolom voor de Calendar), dan staat er een knop om die kolom aan te maken.
 
 Alle views gebruiken de zoekbalk, het persoonsfilter en de filters van de toolbar. Wijzig je een item in een view, dan zie je dat meteen in de andere views, ook bij collega's (realtime).
@@ -71,6 +71,19 @@ Elke view (behalve de Table) heeft rechtsboven de knop **Instellingen**. Het sch
 3. De uren van een item worden gelijk verdeeld over de werkdagen van de periode en over de toegewezen personen. Zonder schatting rekent de view met het aantal uren per dag uit Instellingen.
 4. Pas de capaciteit van één persoon aan in het getal naast de naam.
 5. **Herverdelen:** sleep een item (onder de naam van de persoon) naar de rij van een collega.
+
+## Matrix
+
+Een urenoverzicht: datums horizontaal, projecten met hun tickets of urenregels verticaal. Handig op een bord als Urenregistratie.
+
+1. Voeg een **Matrix**-view toe en kies in Instellingen:
+   - de **datum-kolom** waarop de uren geboekt zijn;
+   - de **op te tellen kolommen** (bijvoorbeeld Uren dev en Uren PM). Zonder keuze telt de view de eerste getal-kolom op;
+   - het **bovenste niveau** (bijvoorbeeld Klant) en de **rijen per** (bijvoorbeeld Fase of project). Beide mogen een Connect boards-, status-, dropdown-, people- of tekstkolom zijn.
+2. Onder elke rij staan de items zelf (tickets of urenregels). Zet ze uit met het vinkje **Tickets**. Klik op een item om het te openen.
+3. Kies **Week**, **Maand** of **Kwartaal** (kwartaal toont één kolom per week) en blader met de pijlen of **Vandaag**. Weekenddagen zijn grijs; vandaag is blauw omlijnd.
+4. **Filters:** kies met de knoppen per niveau (bijvoorbeeld *Klant: Alle*) welke klanten of projecten je ziet. Kies je een klant, dan toont het projectfilter alleen de projecten van die klant. De filters, zoekbalk en persoonfilter van het bord werken ook (bijvoorbeeld alleen billable uren).
+5. Rechts staat het totaal per rij, onderaan het totaal per dag. Klap rijen in met het pijltje of met **Alles inklappen**.
 
 ## Cards
 

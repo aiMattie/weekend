@@ -1,7 +1,7 @@
 "use client";
 
 import { Icon } from "@vibe/core";
-import { Calendar, Chart, Files, Form, Gallery, Gantt, Graph, Location, Table, Team, Timeline } from "@vibe/icons";
+import { Calendar, Chart, Files, Form, Gallery, Gantt, Graph, Location, Table, Team, Time, Timeline } from "@vibe/icons";
 import type { ComponentType } from "react";
 
 /** Kanban has no Vibe icon: three lanes drawn inline. */
@@ -14,8 +14,8 @@ const KanbanIcon = ({ size = 16 }: { size?: number | string; className?: string 
 );
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const ICONS: Record<string, any> = { table: Table, kanban: KanbanIcon, calendar: Calendar, timeline: Timeline, gantt: Gantt, workload: Team, cards: Gallery, chart: Graph, map: Location, files: Files, form: Form };
-const COLORS: Record<string, string> = { table: "#0073ea", kanban: "#00c875", calendar: "#fdab3d", timeline: "#a25ddc", gantt: "#ff158a", workload: "#579bfc", cards: "#ff642e", chart: "#df2f4a", map: "#037f4c", files: "#7f5347", form: "#784bd1" };
+const ICONS: Record<string, any> = { table: Table, kanban: KanbanIcon, calendar: Calendar, timeline: Timeline, gantt: Gantt, workload: Team, cards: Gallery, chart: Graph, map: Location, files: Files, form: Form, matrix: Time };
+const COLORS: Record<string, string> = { table: "#0073ea", kanban: "#00c875", calendar: "#fdab3d", timeline: "#a25ddc", gantt: "#ff158a", workload: "#579bfc", cards: "#ff642e", chart: "#df2f4a", map: "#037f4c", files: "#7f5347", form: "#784bd1", matrix: "#00a9ff" };
 
 export const viewTypeColor = (type: string): string => COLORS[type] ?? "#676879";
 

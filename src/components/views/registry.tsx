@@ -19,6 +19,7 @@ import { devViewComponents } from "@/modules/dev/views";
 import { ChartView } from "./chart-view";
 import { MapView } from "./map-view";
 import { FormView } from "./form-view";
+import { MatrixView } from "./matrix-view";
 import type { ViewProps } from "./types";
 
 const components: Record<string, ComponentType<ViewProps>> = {
@@ -34,6 +35,7 @@ const components: Record<string, ComponentType<ViewProps>> = {
   chart: ChartView,
   map: MapView,
   form: FormView,
+  matrix: MatrixView,
   // <- add new views above this line
 };
 

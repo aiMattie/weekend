@@ -60,7 +60,7 @@ const allWidgetsSchema: Tool = {
 /* ---------------------------------------------------------------- views */
 const viewOut = (v: { id: string; boardId: string; name: string; type: string; settings: unknown; filters: unknown; sort: unknown }) => ({ id: v.id, board_id: v.boardId, name: v.name, type: v.type, settings: v.settings, filters: v.filters, sort: v.sort });
 const createView: Tool = {
-  name: "create_view", description: "Create a view on a board (table, kanban, calendar, timeline, gantt, workload, cards, chart, map, files).",
+  name: "create_view", description: "Create a view on a board (table, kanban, calendar, timeline, gantt, workload, matrix, cards, chart, map, files).",
   inputSchema: z.object({ board_id: id, name: z.string().min(1), type: z.string().default("table"), settings: jsonObject.optional(), filters: jsonArray.optional(), sort: jsonArray.optional() }),
   handler: (actor, i) => viewOut(services.views.create(actor, i.board_id, { name: i.name, type: i.type, settings: i.settings, filters: i.filters, sort: i.sort })),
 };
