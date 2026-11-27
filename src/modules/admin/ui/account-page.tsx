@@ -33,6 +33,7 @@ export function AccountPage({ info }: { info: AccountInfo }) {
         <div className={styles.field}>
           <span className={styles.fieldLabel}>{t("admin.account.logo")}</span>
           <div className={styles.fieldRow}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- authenticated API image */}
             {info.general.logoUrl ? <img src={info.general.logoUrl} alt="Logo" width={64} height={64} style={{ objectFit: "contain", border: "1px solid var(--app-border-soft)", borderRadius: 8 }} data-testid="account-logo" /> : <span className={styles.muted}>{t("admin.account.noLogo")}</span>}
             <input ref={file} type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden onChange={(e) => e.target.files?.[0] && upload(e.target.files[0])} data-testid="account-logo-input" />
             <Button size="small" kind="secondary" onClick={() => file.current?.click()}>{t("admin.account.upload")}</Button>

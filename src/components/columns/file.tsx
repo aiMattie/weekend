@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable @next/next/no-img-element -- user uploads served from /api/v1/assets, not optimizable */
 
 import { Icon } from "@vibe/core";
 import { Attach, Delete, Download, File as FileIcon, Upload } from "@vibe/icons";
