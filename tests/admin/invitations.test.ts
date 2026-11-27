@@ -7,7 +7,6 @@ import { can } from "../../src/lib/permissions";
 import * as audit from "../../src/server/services/audit";
 import * as members from "../../src/server/services/members";
 import * as permissions from "../../src/server/services/permissions";
-import * as account from "../../src/server/services/account";
 import * as security from "../../src/server/services/security";
 import { freshCtx, type Ctx } from "../helpers";
 
